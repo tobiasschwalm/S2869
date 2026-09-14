@@ -10,6 +10,7 @@
       },
       "extensions": [
         "vscjava.vscode-java-pack",
+        "ms-python.python",
         "jebbs.plantuml",
         "esbenp.prettier-vscode",
         "mathematic.vscode-pdf"

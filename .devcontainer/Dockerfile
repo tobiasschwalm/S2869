@@ -1,8 +1,8 @@
 FROM mcr.microsoft.com/devcontainers/base:ubuntu
 
-# System-Tools, Compiler, Node.js, Java, PlantUML
+# System-Tools, Compiler, Node.js, Java, Python, PlantUML
 RUN apt-get update && \
-    apt-get install -y build-essential curl unzip plantuml nodejs openjdk-21-jdk && \
+    apt-get install -y build-essential curl unzip plantuml nodejs openjdk-21-jdk python3 python3-pytest && \
     rm -rf /var/lib/apt/lists/*
 
 # JUnit 5 – Console Standalone (enthält Jupiter + Vintage + Platform)
