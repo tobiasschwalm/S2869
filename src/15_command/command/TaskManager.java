@@ -1,23 +1,16 @@
 package command;
 
-import java.util.ArrayDeque;
-import java.util.Deque;
-
 public class TaskManager {
 
-    private Deque<Command> history = new ArrayDeque<>();
+    // TODO: ausgeführte Befehle für Undo festhalten
 
     public void executeCommand(Command command) {
-        command.execute();
-        history.push(command);
+        // TODO: Befehl ausführen
+        throw new UnsupportedOperationException("TODO");
     }
 
     public void undoLast() {
-        if (!history.isEmpty()) {
-            history.pop().undo();
-        } else {
-            System.out.println("Nichts rückgängig zu machen.");
-        }
+        // TODO: zuletzt ausgeführten Befehl rückgängig machen
+        throw new UnsupportedOperationException("TODO");
     }
-
 }

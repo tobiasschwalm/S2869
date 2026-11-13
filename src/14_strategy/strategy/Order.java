@@ -2,15 +2,15 @@ package strategy;
 
 public class Order {
 
-    private DiscountStrategy discountStrategy;
+    // TODO: Rabattstrategie halten
 
     public void setDiscountStrategy(DiscountStrategy discountStrategy) {
-        this.discountStrategy = discountStrategy;
+        // TODO: Rabattstrategie austauschen
+        throw new UnsupportedOperationException("TODO");
     }
 
     public double getTotal(double value) {
-        // TODO: Delegieren Sie an discountStrategy.apply(value)
-        return 0;
+        // TODO: Endpreis mit der aktuellen Rabattstrategie berechnen
+        throw new UnsupportedOperationException("TODO");
     }
-
 }

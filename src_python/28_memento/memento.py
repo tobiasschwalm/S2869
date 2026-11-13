@@ -22,27 +22,27 @@ class TextEditor:
         return self._text
 
     def create_memento(self) -> TextMemento:
-        # TODO: Erzeugen Sie einen neuen TextMemento mit dem aktuellen Text
-        return None
+        # TODO: Schnappschuss des Zustands erzeugen
+        raise NotImplementedError("TODO")
 
     def restore_memento(self, memento: TextMemento) -> None:
-        # TODO: Stellen Sie den Text aus memento.get_content() wieder her
-        pass
+        # TODO: Zustand aus dem Schnappschuss übernehmen
+        raise NotImplementedError("TODO")
 
 
 class History:
 
     def __init__(self, editor: TextEditor) -> None:
-        self._editor = editor
-        self._stack: list[TextMemento] = []
+        # TODO: Editor und gesicherte Zustände halten
+        raise NotImplementedError("TODO")
 
     def save(self) -> None:
-        # TODO: Speichern Sie den aktuellen Zustand des Editors auf dem Stack
-        pass
+        # TODO: aktuellen Zustand des Editors sichern
+        raise NotImplementedError("TODO")
 
     def undo(self) -> None:
-        # TODO: Falls der Stack nicht leer ist, stellen Sie den letzten Zustand wieder her
-        pass
+        # TODO: zuletzt gesicherten Zustand wiederherstellen
+        raise NotImplementedError("TODO")
 
 
 if __name__ == "__main__":

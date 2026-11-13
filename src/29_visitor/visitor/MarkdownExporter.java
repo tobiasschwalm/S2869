@@ -4,11 +4,13 @@ public class MarkdownExporter implements ExportVisitor {
 
     @Override
     public void visit(TextElement element) {
-        // TODO: Geben Sie element.content direkt aus
+        // TODO: Text als Markdown ausgeben
+        throw new UnsupportedOperationException("TODO");
     }
 
     @Override
     public void visit(ImageElement element) {
-        // TODO: Geben Sie aus: "![" + element.src + "](" + element.src + ")"
+        // TODO: Bild als Markdown ausgeben
+        throw new UnsupportedOperationException("TODO");
     }
 }

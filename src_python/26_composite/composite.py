@@ -28,24 +28,24 @@ class File(FileSystemComponent):
 class Directory(FileSystemComponent):
 
     def __init__(self, name: str) -> None:
-        self._name = name
-        self._children: list[FileSystemComponent] = []
+        # TODO: Name und enthaltene Elemente halten
+        raise NotImplementedError("TODO")
 
     def add(self, component: FileSystemComponent) -> None:
-        self._children.append(component)
+        # TODO: Element aufnehmen
+        raise NotImplementedError("TODO")
 
     def remove(self, component: FileSystemComponent) -> None:
-        self._children.remove(component)
+        # TODO: Element entfernen
+        raise NotImplementedError("TODO")
 
     def get_size(self) -> int:
-        # TODO: Summieren Sie die Größe aller Kinder
-        #       Tipp: sum(child.get_size() for child in self._children)
-        return 0
+        # TODO: Gesamtgröße des Verzeichnisses
+        raise NotImplementedError("TODO")
 
     def print(self, prefix: str) -> None:
-        # TODO: Geben Sie f"{prefix}[{self._name}]" aus,
-        #       dann rufen Sie für jedes Kind print(prefix + "  ") auf
-        pass
+        # TODO: Verzeichnis mit seinem Inhalt als Baum ausgeben
+        raise NotImplementedError("TODO")
 
 
 if __name__ == "__main__":

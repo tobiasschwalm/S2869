@@ -4,8 +4,8 @@ public class SmsNotificationSender extends NotificationSender {
 
     @Override
     protected Notification createNotification() {
-        // TODO: Eine neue SmsNotification zurückgeben
-        return null;
+        // TODO: Benachrichtigung per SMS
+        throw new UnsupportedOperationException("TODO");
     }
 
 }

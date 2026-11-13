@@ -4,7 +4,7 @@ public class NoDiscount implements DiscountStrategy {
 
     @Override
     public double apply(double value) {
-        // TODO: Geben Sie den Wert unverändert zurück
-        return 0;
+        // TODO: Strategie ohne Rabatt
+        throw new UnsupportedOperationException("TODO");
     }
 }

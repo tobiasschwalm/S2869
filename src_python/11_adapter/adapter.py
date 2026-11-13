@@ -25,12 +25,12 @@ class LegacyPaymentGateway:
 class PaymentAdapter(PaymentProvider):
 
     def __init__(self) -> None:
-        self._legacy = LegacyPaymentGateway()
+        # TODO: Altsystem anbinden
+        raise NotImplementedError("TODO")
 
     def pay(self, request: PaymentRequest) -> None:
-        # TODO: Werte aus dem PaymentRequest entnehmen und
-        #       die Methode des Legacy-Systems aufrufen
-        pass
+        # TODO: Zahlung über das Altsystem ausführen
+        raise NotImplementedError("TODO")
 
 
 if __name__ == "__main__":

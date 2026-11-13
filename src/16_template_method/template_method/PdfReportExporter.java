@@ -6,13 +6,13 @@ public class PdfReportExporter extends ReportExporter {
 
     @Override
     protected String formatData(List<String> data) {
-        // TODO: Daten mit Zeilenumbrüchen und dem Prefix "[PDF] " zusammenführen
-        return null;
+        // TODO: PDF-Format: je Eintrag eine Zeile mit Präfix "[PDF] "
+        throw new UnsupportedOperationException("TODO");
     }
 
     @Override
     protected void writeOutput(String content) {
-        // TODO: Ausgabe auf der Konsole mit dem Hinweis "Schreibe PDF:" ausgeben
+        // TODO: auf der Konsole ausgeben, eingeleitet mit "Schreibe PDF:"
+        throw new UnsupportedOperationException("TODO");
     }
-
 }

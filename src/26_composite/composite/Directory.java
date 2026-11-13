@@ -1,35 +1,33 @@
 package composite;
 
-import java.util.ArrayList;
-import java.util.List;
-
 public class Directory implements FileSystemComponent {
 
-    private final String name;
-    private final List<FileSystemComponent> children = new ArrayList<>();
+    // TODO: Name und enthaltene Elemente halten
 
     public Directory(String name) {
-        this.name = name;
+        // TODO: Verzeichnis anlegen
+        throw new UnsupportedOperationException("TODO");
     }
 
     public void add(FileSystemComponent component) {
-        children.add(component);
+        // TODO: Element aufnehmen
+        throw new UnsupportedOperationException("TODO");
     }
 
     public void remove(FileSystemComponent component) {
-        children.remove(component);
+        // TODO: Element entfernen
+        throw new UnsupportedOperationException("TODO");
     }
 
     @Override
     public int getSize() {
-        // TODO: Summieren Sie die Größe aller Kinder
-        //       Tipp: children.stream().mapToInt(FileSystemComponent::getSize).sum()
-        return 0;
+        // TODO: Gesamtgröße des Verzeichnisses
+        throw new UnsupportedOperationException("TODO");
     }
 
     @Override
     public void print(String prefix) {
-        // TODO: Geben Sie prefix + "[" + name + "]" aus,
-        //       dann rufen Sie für jedes Kind print(prefix + "  ") auf
+        // TODO: Verzeichnis mit seinem Inhalt als Baum ausgeben
+        throw new UnsupportedOperationException("TODO");
     }
 }

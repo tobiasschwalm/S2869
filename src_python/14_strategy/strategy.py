@@ -12,32 +12,34 @@ class DiscountStrategy(ABC):
 class NoDiscount(DiscountStrategy):
 
     def apply(self, value: float) -> float:
-        # TODO: Geben Sie den Wert unverändert zurück
-        return 0
+        # TODO: Strategie ohne Rabatt
+        raise NotImplementedError("TODO")
 
 
 class PercentageDiscount(DiscountStrategy):
 
     def __init__(self, percentage: float) -> None:
-        self._percentage = percentage
+        # TODO: Rabattsatz in Prozent übernehmen
+        raise NotImplementedError("TODO")
 
     def apply(self, value: float) -> float:
-        # TODO: Berechnen Sie den Preis nach prozentualem Rabatt
-        #       Formel: value * (1.0 - self._percentage / 100)
-        return 0
+        # TODO: Rabatt prozentual vom Preis abziehen
+        raise NotImplementedError("TODO")
 
 
 class Order:
 
     def __init__(self) -> None:
-        self._discount_strategy: DiscountStrategy | None = None
+        # TODO: Rabattstrategie halten
+        raise NotImplementedError("TODO")
 
     def set_discount_strategy(self, strategy: DiscountStrategy) -> None:
-        self._discount_strategy = strategy
+        # TODO: Rabattstrategie austauschen
+        raise NotImplementedError("TODO")
 
     def get_total(self, value: float) -> float:
-        # TODO: Delegieren Sie an self._discount_strategy.apply(value)
-        return 0
+        # TODO: Endpreis mit der aktuellen Rabattstrategie berechnen
+        raise NotImplementedError("TODO")
 
 
 if __name__ == "__main__":

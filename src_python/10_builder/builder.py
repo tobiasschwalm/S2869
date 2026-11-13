@@ -16,25 +16,24 @@ class Person:
 class PersonBuilder:
 
     def __init__(self) -> None:
-        self._name: str | None = None
-        self._phone: str | None = None
-        self._email: str | None = None
+        # TODO: gesammelte Werte vorbelegen
+        raise NotImplementedError("TODO")
 
     def name(self, name: str) -> "PersonBuilder":
-        # TODO: Setzen Sie self._name und geben Sie self zurück (fluent API)
-        return self
+        # TODO: name übernehmen, Aufruf verkettbar
+        raise NotImplementedError("TODO")
 
     def phone(self, phone: str) -> "PersonBuilder":
-        # TODO: Setzen Sie self._phone und geben Sie self zurück (fluent API)
-        return self
+        # TODO: phone übernehmen, Aufruf verkettbar
+        raise NotImplementedError("TODO")
 
     def email(self, email: str) -> "PersonBuilder":
-        # TODO: Setzen Sie self._email und geben Sie self zurück (fluent API)
-        return self
+        # TODO: email übernehmen, Aufruf verkettbar
+        raise NotImplementedError("TODO")
 
     def build(self) -> Person:
-        # TODO: Erzeugen Sie ein neues Person-Objekt mit den gesammelten Werten
-        return None
+        # TODO: Person aus den gesammelten Werten erzeugen
+        raise NotImplementedError("TODO")
 
 
 if __name__ == "__main__":

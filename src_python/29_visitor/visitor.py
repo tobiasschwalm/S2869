@@ -28,7 +28,8 @@ class TextElement(DocumentElement):
         self.content = content
 
     def accept(self, visitor: ExportVisitor) -> None:
-        visitor.visit_text(self)
+        # TODO: Element dem Besucher übergeben
+        raise NotImplementedError("TODO")
 
 
 class ImageElement(DocumentElement):
@@ -37,7 +38,8 @@ class ImageElement(DocumentElement):
         self.src = src
 
     def accept(self, visitor: ExportVisitor) -> None:
-        visitor.visit_image(self)
+        # TODO: Element dem Besucher übergeben
+        raise NotImplementedError("TODO")
 
 
 class HtmlExporter(ExportVisitor):
@@ -52,12 +54,12 @@ class HtmlExporter(ExportVisitor):
 class MarkdownExporter(ExportVisitor):
 
     def visit_text(self, element: TextElement) -> None:
-        # TODO: Geben Sie element.content direkt aus
-        pass
+        # TODO: Text als Markdown ausgeben
+        raise NotImplementedError("TODO")
 
     def visit_image(self, element: ImageElement) -> None:
-        # TODO: Geben Sie aus: f"![{element.src}]({element.src})"
-        pass
+        # TODO: Bild als Markdown ausgeben
+        raise NotImplementedError("TODO")
 
 
 if __name__ == "__main__":

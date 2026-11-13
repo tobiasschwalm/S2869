@@ -4,13 +4,13 @@ public class SmsChannelFactory implements ChannelFactory {
 
     @Override
     public Message createMessage() {
-        // TODO: Geben Sie eine neue SmsMessage zurück
-        return null;
+        // TODO: Nachricht der SMS-Familie
+        throw new UnsupportedOperationException("TODO");
     }
 
     @Override
     public Sender createSender() {
-        // TODO: Geben Sie einen neuen SmsSender zurück
-        return null;
+        // TODO: Versand der SMS-Familie
+        throw new UnsupportedOperationException("TODO");
     }
 }

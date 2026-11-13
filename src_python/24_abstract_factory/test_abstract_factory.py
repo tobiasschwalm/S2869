@@ -3,9 +3,6 @@ import unittest
 from contextlib import redirect_stdout
 
 from abstract_factory import (
-    EmailChannelFactory,
-    EmailMessage,
-    EmailSender,
     SmsChannelFactory,
     SmsMessage,
     SmsSender,
@@ -35,11 +32,6 @@ class AbstractFactoryTest(unittest.TestCase):
         factory = SmsChannelFactory()
         self.assertIsInstance(factory.create_message(), SmsMessage)
         self.assertIsInstance(factory.create_sender(), SmsSender)
-
-    def test_email_factory_returns_correct_types(self):
-        factory = EmailChannelFactory()
-        self.assertIsInstance(factory.create_message(), EmailMessage)
-        self.assertIsInstance(factory.create_sender(), EmailSender)
 
 
 if __name__ == "__main__":

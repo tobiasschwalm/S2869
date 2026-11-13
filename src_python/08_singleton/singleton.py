@@ -3,25 +3,17 @@
 
 class Counter:
 
-    # TODO: Deklarieren Sie eine Klassenvariable _instance (Startwert None)
-    _instance = None
+    # TODO: Sicherstellen, dass es genau eine Instanz von Counter gibt
 
     def __init__(self) -> None:
-        # TODO: Werfen Sie RuntimeError("Singleton: get_instance() verwenden"),
-        #       falls bereits eine Instanz existiert
-        #       (Pythons Ersatz für einen privaten Konstruktor)
+        # TODO: weitere direkte Instanziierung mit RuntimeError abweisen
+        raise NotImplementedError("TODO")
         self._value = 0
-        if Counter._instance is not None:
-            raise RuntimeError("Singleton: get_instance() verwenden")
 
-    # TODO: Implementieren Sie get_instance() mit Lazy Initialization
-    #       Falls _instance None ist -> neue Instanz erzeugen und speichern
-    #       Anschließend _instance zurückgeben
     @classmethod
     def get_instance(cls) -> "Counter":
-        if Counter._instance is None:
-            Counter._instance = Counter()
-        return Counter._instance
+        # TODO: die einzige Instanz liefern
+        raise NotImplementedError("TODO")
 
     def increment(self) -> None:
         self._value += 1

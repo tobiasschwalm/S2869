@@ -12,12 +12,13 @@ public class TextEditor {
         return text;
     }
 
-    // TODO: Erzeugen Sie einen neuen TextMemento mit dem aktuellen text
     public TextMemento createMemento() {
-        return null;
+        // TODO: Schnappschuss des Zustands erzeugen
+        throw new UnsupportedOperationException("TODO");
     }
 
-    // TODO: Stellen Sie text aus memento.getContent() wieder her
     public void restoreMemento(TextMemento memento) {
+        // TODO: Zustand aus dem Schnappschuss übernehmen
+        throw new UnsupportedOperationException("TODO");
     }
 }

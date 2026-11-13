@@ -10,6 +10,7 @@ public class TextElement implements DocumentElement {
 
     @Override
     public void accept(ExportVisitor visitor) {
-        visitor.visit(this);
+        // TODO: Element dem Besucher übergeben
+        throw new UnsupportedOperationException("TODO");
     }
 }

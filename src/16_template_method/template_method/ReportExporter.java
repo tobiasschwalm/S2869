@@ -5,9 +5,8 @@ import java.util.List;
 public abstract class ReportExporter {
 
     public final void export() {
-        List<String> data = readData();
-        String formatted = formatData(data);
-        writeOutput(formatted);
+        // TODO: Exportablauf aus den Einzelschritten zusammensetzen
+        throw new UnsupportedOperationException("TODO");
     }
 
     private List<String> readData() {

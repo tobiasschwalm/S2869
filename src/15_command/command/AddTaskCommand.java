@@ -2,21 +2,20 @@ package command;
 
 public class AddTaskCommand implements Command {
 
-    private TaskList receiver;
-    private String task;
-
     public AddTaskCommand(TaskList receiver, String task) {
-        this.receiver = receiver;
-        this.task = task;
+        // TODO: alles merken, was für Ausführen und Rückgängigmachen nötig ist
+        throw new UnsupportedOperationException("TODO");
     }
 
     @Override
     public void execute() {
-        // TODO: Aufgabe beim Receiver hinzufügen
+        // TODO: Aufgabe anlegen
+        throw new UnsupportedOperationException("TODO");
     }
 
     @Override
     public void undo() {
-        // TODO: Aufgabe beim Receiver entfernen
+        // TODO: Wirkung von execute() zurücknehmen
+        throw new UnsupportedOperationException("TODO");
     }
 }

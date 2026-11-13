@@ -1,22 +1,21 @@
 package memento;
 
-import java.util.ArrayDeque;
-import java.util.Deque;
-
 public class History {
 
-    private final Deque<TextMemento> stack = new ArrayDeque<>();
-    private final TextEditor editor;
+    // TODO: Editor und gesicherte Zustände halten
 
     public History(TextEditor editor) {
-        this.editor = editor;
+        // TODO: Verlauf für diesen Editor anlegen
+        throw new UnsupportedOperationException("TODO");
     }
 
-    // TODO: Speichern Sie den aktuellen Zustand des Editors auf dem Stack
     public void save() {
+        // TODO: aktuellen Zustand des Editors sichern
+        throw new UnsupportedOperationException("TODO");
     }
 
-    // TODO: Falls der Stack nicht leer ist, stellen Sie den letzten Zustand wieder her
     public void undo() {
+        // TODO: zuletzt gesicherten Zustand wiederherstellen
+        throw new UnsupportedOperationException("TODO");
     }
 }

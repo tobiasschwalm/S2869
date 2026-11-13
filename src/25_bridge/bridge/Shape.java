@@ -2,10 +2,11 @@ package bridge;
 
 public abstract class Shape {
 
-    protected final Color color;
+    // TODO: Verbindung zur Farbe halten
 
     public Shape(Color color) {
-        this.color = color;
+        // TODO: Farbe übernehmen
+        throw new UnsupportedOperationException("TODO");
     }
 
     public abstract String draw();

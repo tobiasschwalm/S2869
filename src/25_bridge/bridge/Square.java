@@ -8,7 +8,7 @@ public class Square extends Shape {
 
     @Override
     public String draw() {
-        // TODO: Geben Sie zurück: "Quadrat in " + color.fill()
-        return null;
+        // TODO: Form mit ihrer Farbe beschreiben
+        throw new UnsupportedOperationException("TODO");
     }
 }

@@ -26,8 +26,8 @@ class NotificationSender(ABC):
 
     @final
     def notify_customer(self, recipient: str, message: str) -> None:
-        notification = self._create_notification()
-        notification.send(recipient, message)
+        # TODO: passende Benachrichtigung erzeugen und versenden
+        raise NotImplementedError("TODO")
 
     @abstractmethod
     def _create_notification(self) -> Notification: ...
@@ -36,15 +36,15 @@ class NotificationSender(ABC):
 class EmailNotificationSender(NotificationSender):
 
     def _create_notification(self) -> Notification:
-        # TODO: Geben Sie eine neue EmailNotification zurück
-        return None
+        # TODO: Benachrichtigung per E-Mail
+        raise NotImplementedError("TODO")
 
 
 class SmsNotificationSender(NotificationSender):
 
     def _create_notification(self) -> Notification:
-        # TODO: Geben Sie eine neue SmsNotification zurück
-        return None
+        # TODO: Benachrichtigung per SMS
+        raise NotImplementedError("TODO")
 
 
 if __name__ == "__main__":

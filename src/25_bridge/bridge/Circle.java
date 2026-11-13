@@ -8,7 +8,7 @@ public class Circle extends Shape {
 
     @Override
     public String draw() {
-        // TODO: Geben Sie zurück: "Kreis in " + color.fill()
-        return null;
+        // TODO: Form mit ihrer Farbe beschreiben
+        throw new UnsupportedOperationException("TODO");
     }
 }

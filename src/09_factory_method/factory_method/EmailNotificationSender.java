@@ -4,7 +4,7 @@ public class EmailNotificationSender extends NotificationSender {
 
     @Override
     protected Notification createNotification() {
-        // TODO: Eine neue EmailNotification zurückgeben
-        return null;
+        // TODO: Benachrichtigung per E-Mail
+        throw new UnsupportedOperationException("TODO");
     }
 }

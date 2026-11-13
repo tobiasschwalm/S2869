@@ -4,6 +4,7 @@ public class SmsSender implements Sender {
 
     @Override
     public void send(String to, String message) {
-        // TODO: Geben Sie aus: "SMS an " + to + ": " + message
+        // TODO: SMS an den Empfänger auf der Konsole ausgeben
+        throw new UnsupportedOperationException("TODO");
     }
 }

@@ -32,32 +32,31 @@ class TaskList:
 class AddTaskCommand(Command):
 
     def __init__(self, receiver: TaskList, task: str) -> None:
-        self._receiver = receiver
-        self._task = task
+        # TODO: alles merken, was für Ausführen und Rückgängigmachen nötig ist
+        raise NotImplementedError("TODO")
 
     def execute(self) -> None:
-        # TODO: Aufgabe beim Receiver hinzufügen
-        pass
+        # TODO: Aufgabe anlegen
+        raise NotImplementedError("TODO")
 
     def undo(self) -> None:
-        # TODO: Aufgabe beim Receiver entfernen
-        pass
+        # TODO: Wirkung von execute() zurücknehmen
+        raise NotImplementedError("TODO")
 
 
 class TaskManager:
 
     def __init__(self) -> None:
-        self._history: list[Command] = []
+        # TODO: ausgeführte Befehle für Undo festhalten
+        raise NotImplementedError("TODO")
 
     def execute_command(self, command: Command) -> None:
-        command.execute()
-        self._history.append(command)
+        # TODO: Befehl ausführen
+        raise NotImplementedError("TODO")
 
     def undo_last(self) -> None:
-        if self._history:
-            self._history.pop().undo()
-        else:
-            print("Nichts rückgängig zu machen.")
+        # TODO: zuletzt ausgeführten Befehl rückgängig machen
+        raise NotImplementedError("TODO")
 
 
 if __name__ == "__main__":

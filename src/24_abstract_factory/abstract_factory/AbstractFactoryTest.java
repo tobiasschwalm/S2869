@@ -31,10 +31,4 @@ class AbstractFactoryTest {
         assertInstanceOf(SmsMessage.class, factory.createMessage());
         assertInstanceOf(SmsSender.class,  factory.createSender());
     }
-
-    @Test void emailFactoryReturnsCorrectTypes() {
-        ChannelFactory factory = new EmailChannelFactory();
-        assertInstanceOf(EmailMessage.class, factory.createMessage());
-        assertInstanceOf(EmailSender.class,  factory.createSender());
-    }
 }

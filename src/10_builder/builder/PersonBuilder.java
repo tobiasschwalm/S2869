@@ -2,28 +2,26 @@ package builder;
 
 public class PersonBuilder {
 
-    private String name;
-    private String phone;
-    private String email;
+    // TODO: gesammelte Werte halten
 
-    // TODO: Setzen Sie das Attribut name und geben Sie this zurück (fluent API)
     public PersonBuilder name(String name) {
-        return this;
+        // TODO: name übernehmen, Aufruf verkettbar
+        throw new UnsupportedOperationException("TODO");
     }
 
-    // TODO: Setzen Sie das Attribut phone und geben Sie this zurück (fluent API)
     public PersonBuilder phone(String phone) {
-        return this;
+        // TODO: phone übernehmen, Aufruf verkettbar
+        throw new UnsupportedOperationException("TODO");
     }
 
-    // TODO: Setzen Sie das Attribut email und geben Sie this zurück (fluent API)
     public PersonBuilder email(String email) {
-        return this;
+        // TODO: email übernehmen, Aufruf verkettbar
+        throw new UnsupportedOperationException("TODO");
     }
 
-    // TODO: Erzeugen Sie ein neues Person-Objekt mit den gesammelten Werten
     public Person build() {
-        return null;
+        // TODO: Person aus den gesammelten Werten erzeugen
+        throw new UnsupportedOperationException("TODO");
     }
 
 }

@@ -48,26 +48,26 @@ class EmailChannelFactory(ChannelFactory):
 class SmsMessage(Message):
 
     def format(self, content: str) -> str:
-        # TODO: Geben Sie zurück: "SMS: " + content
-        return None
+        # TODO: Inhalt als SMS aufbereiten
+        raise NotImplementedError("TODO")
 
 
 class SmsSender(Sender):
 
     def send(self, to: str, message: str) -> None:
-        # TODO: Geben Sie aus: "SMS an " + to + ": " + message
-        pass
+        # TODO: SMS an den Empfänger auf der Konsole ausgeben
+        raise NotImplementedError("TODO")
 
 
 class SmsChannelFactory(ChannelFactory):
 
     def create_message(self) -> Message:
-        # TODO: Geben Sie eine neue SmsMessage zurück
-        return None
+        # TODO: Nachricht der SMS-Familie
+        raise NotImplementedError("TODO")
 
     def create_sender(self) -> Sender:
-        # TODO: Geben Sie einen neuen SmsSender zurück
-        return None
+        # TODO: Versand der SMS-Familie
+        raise NotImplementedError("TODO")
 
 
 def send_notification(factory: ChannelFactory, to: str, content: str) -> None:

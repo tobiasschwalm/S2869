@@ -22,15 +22,12 @@ class ShippingService:
 class OrderProcessingFacade:
 
     def __init__(self) -> None:
-        self._warehouse = WarehouseService()
-        self._payment = PaymentService()
-        self._shipping = ShippingService()
+        # TODO: Zugriff auf die Subsysteme Lager, Zahlung und Versand
+        raise NotImplementedError("TODO")
 
     def place_order(self, order_id: str, amount: float) -> None:
-        # TODO: 1. Bestand im Lager reservieren
-        # TODO: 2. Zahlung verarbeiten
-        # TODO: 3. Versand beauftragen
-        pass
+        # TODO: Bestellung über die Subsysteme abwickeln
+        raise NotImplementedError("TODO")
 
 
 if __name__ == "__main__":

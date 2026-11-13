@@ -1,32 +1,28 @@
 package observer;
 
-import java.util.ArrayList;
-import java.util.List;
-
 public class Order {
 
-    private List<Observer> observers = new ArrayList<>();
     private OrderStatus status;
 
+    // TODO: registrierte Beobachter verwalten
+
     public void attach(Observer observer) {
-        // TODO: Observer zur Liste hinzufügen
+        // TODO: Beobachter registrieren
+        throw new UnsupportedOperationException("TODO");
     }
 
     public void detach(Observer observer) {
-        // TODO: Observer aus der Liste entfernen
-    }
-
-    private void notifyObservers() {
-        // TODO: Alle Observer benachrichtigen (update() aufrufen)
+        // TODO: Beobachter abmelden
+        throw new UnsupportedOperationException("TODO");
     }
 
     public void setStatus(OrderStatus status) {
         this.status = status;
-        notifyObservers();
+        // TODO: alle registrierten Beobachter über den neuen Status informieren
+        throw new UnsupportedOperationException("TODO");
     }
 
     public OrderStatus getStatus() {
         return status;
     }
-
 }

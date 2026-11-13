@@ -6,12 +6,13 @@ public class CsvReportExporter extends ReportExporter {
 
     @Override
     protected String formatData(List<String> data) {
-        // TODO: Daten als kommaseparierte Zeile zusammenführen
-        return null;
+        // TODO: CSV-Format: alle Einträge in einer Zeile, durch Komma getrennt
+        throw new UnsupportedOperationException("TODO");
     }
 
     @Override
     protected void writeOutput(String content) {
-        // TODO: Ausgabe auf der Konsole mit dem Hinweis "Schreibe CSV:" ausgeben
+        // TODO: auf der Konsole ausgeben, eingeleitet mit "Schreibe CSV:"
+        throw new UnsupportedOperationException("TODO");
     }
 }

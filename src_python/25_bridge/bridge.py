@@ -24,7 +24,8 @@ class Blue(Color):
 class Shape(ABC):
 
     def __init__(self, color: Color) -> None:
-        self.color = color
+        # TODO: Verbindung zur Farbe halten
+        raise NotImplementedError("TODO")
 
     @abstractmethod
     def draw(self) -> str: ...
@@ -33,15 +34,15 @@ class Shape(ABC):
 class Circle(Shape):
 
     def draw(self) -> str:
-        # TODO: Geben Sie zurück: f"Kreis in {self.color.fill()}"
-        return None
+        # TODO: Form mit ihrer Farbe beschreiben
+        raise NotImplementedError("TODO")
 
 
 class Square(Shape):
 
     def draw(self) -> str:
-        # TODO: Geben Sie zurück: f"Quadrat in {self.color.fill()}"
-        return None
+        # TODO: Form mit ihrer Farbe beschreiben
+        raise NotImplementedError("TODO")
 
 
 if __name__ == "__main__":

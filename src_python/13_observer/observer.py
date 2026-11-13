@@ -22,24 +22,22 @@ class Observer(ABC):
 class Order:
 
     def __init__(self) -> None:
-        self._observers: list[Observer] = []
         self._status: OrderStatus | None = None
+        # TODO: registrierte Beobachter verwalten
+        raise NotImplementedError("TODO")
 
     def attach(self, observer: Observer) -> None:
-        # TODO: Observer zur Liste hinzufügen
-        pass
+        # TODO: Beobachter registrieren
+        raise NotImplementedError("TODO")
 
     def detach(self, observer: Observer) -> None:
-        # TODO: Observer aus der Liste entfernen
-        pass
-
-    def _notify_observers(self) -> None:
-        # TODO: Alle Observer benachrichtigen (update() aufrufen)
-        pass
+        # TODO: Beobachter abmelden
+        raise NotImplementedError("TODO")
 
     def set_status(self, status: OrderStatus) -> None:
         self._status = status
-        self._notify_observers()
+        # TODO: alle registrierten Beobachter über den neuen Status informieren
+        raise NotImplementedError("TODO")
 
     def get_status(self) -> OrderStatus | None:
         return self._status
