@@ -2,17 +2,9 @@ package composite;
 
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
-import java.io.*;
+import java.util.List;
 
 class CompositeTest {
-
-    static String capture(Runnable r) {
-        PrintStream orig = System.out;
-        ByteArrayOutputStream buf = new ByteArrayOutputStream();
-        System.setOut(new PrintStream(buf));
-        try { r.run(); } finally { System.setOut(orig); }
-        return buf.toString();
-    }
 
     @Test void emptyDirectoryHasSizeZero() {
         assertEquals(0, new Directory("leer").getSize());
@@ -34,11 +26,31 @@ class CompositeTest {
         assertEquals(200, outer.getSize());
     }
 
-    @Test void printOutputsDirectoryAndFileNames() {
+    @Test void removedChildNoLongerCounts() {
+        Directory dir = new Directory("d");
+        File a = new File("a.txt", 100);
+        dir.add(a);
+        dir.add(new File("b.txt", 200));
+        dir.remove(a);
+        assertEquals(200, dir.getSize());
+    }
+
+    @Test void linesShowDirectoryAndIndentedFile() {
         Directory dir = new Directory("mydir");
         dir.add(new File("f.txt", 10));
-        String out = capture(() -> dir.print(""));
-        assertTrue(out.contains("mydir"), "Verzeichnisname fehlt in: " + out);
-        assertTrue(out.contains("f.txt"), "Dateiname fehlt in: " + out);
+        assertEquals(List.of("[mydir]", "  f.txt (10 KB)"), dir.lines());
+    }
+
+    @Test void nestedLinesAreIndentedPerLevel() {
+        Directory inner = new Directory("inner");
+        inner.add(new File("x.txt", 50));
+        Directory outer = new Directory("outer");
+        outer.add(inner);
+        outer.add(new File("y.txt", 150));
+        assertEquals(List.of(
+                "[outer]",
+                "  [inner]",
+                "    x.txt (50 KB)",
+                "  y.txt (150 KB)"), outer.lines());
     }
 }

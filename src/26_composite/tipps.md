@@ -4,16 +4,15 @@ Optionale Hilfestellung: erst nachlesen, wenn es mit `aufgabe.pdf` und den Tests
 
 ## Reihenfolge
 
-Zuerst `FileSystemComponent.java` und `File.java` lesen. `File` ist das Blatt, `Directory` der Knoten. Ein Verzeichnis kann Dateien und weitere Verzeichnisse enthalten.
+Zuerst `FileSystemComponent.java` und `File.java` lesen. `File` ist das Blatt, `Directory` das Kompositum. Ein Verzeichnis kann Dateien und weitere Verzeichnisse enthalten.
 
 ## Directory.java
 
-Felder, Vorschlag für Konstruktor, `add()` und `remove()`:
+Membervariablen, Konstruktor, `add()` und `remove()` als Vorschlag:
+
+Oben in der Datei: `import java.util.ArrayList;` (`List` ist schon importiert).
 
 ```java
-import java.util.ArrayList;
-import java.util.List;
-
 private final String name;
 private final List<FileSystemComponent> children = new ArrayList<>();
 
@@ -30,5 +29,6 @@ public void remove(FileSystemComponent component) {
 }
 ```
 
-1. `getSize()`: Die Größe aller Kinder summieren. Tipp: `children.stream().mapToInt(FileSystemComponent::getSize).sum()`
-2. `print(String prefix)`: `prefix + "[" + name + "]"` ausgeben. Dann für jedes Kind `print(prefix + "  ")` aufrufen.
+1. Größe (`getSize()`): die Größe aller Kinder summieren. Tipp: `children.stream().mapToInt(FileSystemComponent::getSize).sum()`
+2. Zeilen (`lines()`): zuerst die eigene Zeile `[Name]`, dann die mit `indent` eingerückten Zeilen jedes Kindes anhängen.
+3. Einrückung: Jede Ebene rückt einmal ein, einen Zähler braucht es nicht. `docs` liefert `[Dokumente]`, `  readme.txt (10 KB)` und `  notes.txt (20 KB)`; `root` rückt diese Zeilen noch einmal ein, also steht `readme.txt` dort mit vier Leerzeichen.

@@ -9,7 +9,12 @@ class FileSystemComponent(ABC):
     def get_size(self) -> int: ...
 
     @abstractmethod
-    def print(self, prefix: str) -> None: ...
+    def lines(self) -> list[str]:
+        """Zeilen der Baumansicht, die erste Zeile ist das Element selbst."""
+
+    def print(self) -> None:
+        for line in self.lines():
+            print(line)
 
 
 class File(FileSystemComponent):
@@ -21,8 +26,13 @@ class File(FileSystemComponent):
     def get_size(self) -> int:
         return self._size
 
-    def print(self, prefix: str) -> None:
-        print(f"{prefix}{self._name} ({self._size} KB)")
+    def lines(self) -> list[str]:
+        return [f"{self._name} ({self._size} KB)"]
+
+
+def _indent(lines: list[str]) -> list[str]:
+    """Vorgegeben: rückt jede Zeile um zwei Leerzeichen ein."""
+    return ["  " + line for line in lines]
 
 
 class Directory(FileSystemComponent):
@@ -43,8 +53,8 @@ class Directory(FileSystemComponent):
         # TODO: Gesamtgröße des Verzeichnisses
         raise NotImplementedError("TODO")
 
-    def print(self, prefix: str) -> None:
-        # TODO: Verzeichnis mit seinem Inhalt als Baum ausgeben
+    def lines(self) -> list[str]:
+        # TODO: eigene Zeile, darunter die eingerückten Zeilen aller Kinder
         raise NotImplementedError("TODO")
 
 
@@ -61,5 +71,5 @@ if __name__ == "__main__":
     root.add(docs)
     root.add(photo)
 
-    root.print("")
+    root.print()
     print(f"Gesamtgröße: {root.get_size()} KB")

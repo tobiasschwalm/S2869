@@ -1,15 +1,6 @@
-import io
 import unittest
-from contextlib import redirect_stdout
 
 from composite import Directory, File
-
-
-def capture(func) -> str:
-    buf = io.StringIO()
-    with redirect_stdout(buf):
-        func()
-    return buf.getvalue()
 
 
 class CompositeTest(unittest.TestCase):
@@ -31,12 +22,31 @@ class CompositeTest(unittest.TestCase):
         outer.add(File("y.txt", 150))
         self.assertEqual(200, outer.get_size())
 
-    def test_print_outputs_directory_and_file_names(self):
+    def test_removed_child_no_longer_counts(self):
+        directory = Directory("d")
+        a = File("a.txt", 100)
+        directory.add(a)
+        directory.add(File("b.txt", 200))
+        directory.remove(a)
+        self.assertEqual(200, directory.get_size())
+
+    def test_lines_show_directory_and_indented_file(self):
         directory = Directory("mydir")
         directory.add(File("f.txt", 10))
-        out = capture(lambda: directory.print(""))
-        self.assertIn("mydir", out, f"Verzeichnisname fehlt in: {out}")
-        self.assertIn("f.txt", out, f"Dateiname fehlt in: {out}")
+        self.assertEqual(["[mydir]", "  f.txt (10 KB)"], directory.lines())
+
+    def test_nested_lines_are_indented_per_level(self):
+        inner = Directory("inner")
+        inner.add(File("x.txt", 50))
+        outer = Directory("outer")
+        outer.add(inner)
+        outer.add(File("y.txt", 150))
+        self.assertEqual([
+            "[outer]",
+            "  [inner]",
+            "    x.txt (50 KB)",
+            "  y.txt (150 KB)",
+        ], outer.lines())
 
 
 if __name__ == "__main__":

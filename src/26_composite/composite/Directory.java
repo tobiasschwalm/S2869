@@ -1,5 +1,7 @@
 package composite;
 
+import java.util.List;
+
 public class Directory implements FileSystemComponent {
 
     // TODO: Name und enthaltene Elemente halten
@@ -26,8 +28,13 @@ public class Directory implements FileSystemComponent {
     }
 
     @Override
-    public void print(String prefix) {
-        // TODO: Verzeichnis mit seinem Inhalt als Baum ausgeben
+    public List<String> lines() {
+        // TODO: eigene Zeile, darunter die eingerückten Zeilen aller Kinder
         throw new UnsupportedOperationException("TODO");
+    }
+
+    // Vorgegeben: rückt jede Zeile um zwei Leerzeichen ein
+    private static List<String> indent(List<String> lines) {
+        return lines.stream().map(line -> "  " + line).toList();
     }
 }

@@ -15,7 +15,7 @@ public class Main {
         root.add(docs);
         root.add(photo);
 
-        root.print("");
+        root.print();
         System.out.println("Gesamtgröße: " + root.getSize() + " KB");
     }
 }

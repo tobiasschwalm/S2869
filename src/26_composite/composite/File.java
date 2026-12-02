@@ -1,5 +1,7 @@
 package composite;
 
+import java.util.List;
+
 public class File implements FileSystemComponent {
 
     private final String name;
@@ -16,7 +18,7 @@ public class File implements FileSystemComponent {
     }
 
     @Override
-    public void print(String prefix) {
-        System.out.println(prefix + name + " (" + size + " KB)");
+    public List<String> lines() {
+        return List.of(name + " (" + size + " KB)");
     }
 }
