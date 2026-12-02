@@ -3,24 +3,12 @@ package builder;
 public class Main {
 
     public static void main(String[] args) {
-        Person p1 = new PersonBuilder()
-                .name("John")
-                .phone("+49111222333")
+        Query query = new QueryBuilder("users")
+                .where("role = ?", "ADMIN")
+                .where("age >= ?", 18)
+                .orderBy("name")
                 .build();
-
-        Person p2 = new PersonBuilder()
-                .name("Alice")
-                .email("alice@example.com")
-                .build();
-
-        Person p3 = new PersonBuilder()
-                .name("Bob")
-                .phone("+49444555666")
-                .email("bob@example.com")
-                .build();
-
-        System.out.println(p1);
-        System.out.println(p2);
-        System.out.println(p3);
+        System.out.println("SQL:       " + query.sql());
+        System.out.println("Parameter: " + query.params());
     }
 }
